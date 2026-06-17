@@ -1,6 +1,6 @@
 html
 {
-    
+    font-family: 'Exo 2';
 }
 body
 {
@@ -46,11 +46,17 @@ nav
     clear: both;
     padding-bottom: 40px;
 }
+p
+{
+    font-size: 20px;
+}
+li
+{
+    font-size: 20px;
+}
 article
 {
-    margin: 0px;
     clear: both;
-	color: #005888;
     font-family: 'Exo 2';
     padding-bottom: 20px;
 }
@@ -72,6 +78,11 @@ article img
     margin: auto;
     width: 100%;
 }
+img.fill
+{
+    margin: auto;
+    width: 100%;
+}
 nav
 {
     background-color: #005888;
@@ -85,7 +96,7 @@ ul.menu
 li.menubutton a
 {
     background-color: #005888;
-    width: 240px;
+    width: 300px;
     color: white;
     font-family: 'Play';
     font-size: 30px;
@@ -114,26 +125,10 @@ footer
     padding: 40px;
     text-align: center;
 }
-footer h3
-{
-    margin: 0px;
-    padding-bottom: 10px;
-    color: white;
-    font-family: 'Audiowide';
-}
-footer p
-{
-    margin: 0px;
-    color: white;
-    font-family: 'Courier New', bold;
-    font-weight: bold;
-    font-size: 18px;
-}
 .image-header
 {
     background-color: #005588;
     color: white;
-    margin: 0px;
     padding-top: 20px;
     padding-bottom: 20px;
     text-align: center;
@@ -168,17 +163,22 @@ div.centered
     width: 100%;
     text-align: center;
 }
-div.home-left
+.home-left
 {
-    padding-top: 20px;
     float: left;
-    width: 400px;
+    width: 200px;
 }
-div.home-right
+img.home-left
 {
-    padding-top: 20px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: #005888;
+}
+.home-right
+{
     float: right;
-    width: 600px;
+    width: 800px;
+    flex: 1;
 }
 div.download-button a
 {
@@ -271,4 +271,20 @@ div.download-button-big a:hover
 .zoomable:hover
 {
     transform: scale(1.5);
+}
+.home-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+section {
+    margin-bottom: 40px;
+}
+.highlight
+{
+    width: 280px;
+    height: 200px;
+    float: left;
+    padding: 10px;
+    display: block;
 }
